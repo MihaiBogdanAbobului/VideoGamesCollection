@@ -14,6 +14,12 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] jeuxVideos = { "Uncharted 4", "Cuphead", "Fortnite", "GTA 6", "Wii Sport Resort" };
+        int[] heuresPassées = { 80, 8, 600, 20, 1000 };
+
+        for (int i = 0; i < jeuxVideos.Length; i++)
+        {
+            Console.WriteLine(jeuxVideos[i] + " - " + heuresPassées[i].ToString() + " heures."); 
+        }
     }
 }
